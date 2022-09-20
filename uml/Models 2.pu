@@ -1,0 +1,75 @@
+@startuml
+
+together {
+class MealEntityCategory << enumeration >> {
+	dish
+	sidedish
+	dessert
+	soups
+	dishDefault
+	dessertCounter
+	dishGrill
+}
+
+class Fahrzeug {
+	{field} name
+	{field} typ
+	{field} gewicht
+	{field} passagierGewicht
+	{field} urWert
+	{field} cwWert
+	{field} stirnfläche
+	{field} antriebsArt
+	{field} antriebsEffizienz
+	
+}
+
+class FahrzeugViewModel {
+	{field} String name
+	{field} String price
+	{field} MealViewModelCategory category
+	{field} URL image
+	{field} String[] allergens
+}
+}
+
+MealEntity "0..*" - "1" MealEntityCategory
+MealViewModel "0..*" - "1" MealViewModelCategory
+
+together {
+class "ProfEntity / ProfViewModel" as Prof {
+	{field} String name
+	{field} String field
+	{field} String phone
+	{field} String mail
+	{field} URL link
+}
+
+class "MessageEntity / MessageViewModel" as Message {
+	{field} String senderId
+	{field} String senderDisplayName
+	{field} Date date
+	{field} String text
+}
+
+class "ChannelEntity / ChannelViewModel" as Channel {
+	{field} UUID id
+	{field} String name
+	{field} String revision
+}
+
+class "NewsEntity / NewsViewModel" as News {
+	{field} String title
+	{field} String link
+	{field} Date pubDate
+}
+}
+
+MealEntity -[hidden]--> Prof
+MealViewModel -[hidden]--> Message
+Prof -[hidden]--> Channel
+Message -[hidden]--> News
+
+
+@enduml
+

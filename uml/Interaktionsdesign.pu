@@ -1,0 +1,33 @@
+@startuml
+
+state "SCR01 Navbar (Nutzer)" as tap{
+state "SCR02-01\nFahrzeug Liste\n(Nutzer)" as SCR0201
+state "SCR05\nLogin" as SCR05
+
+
+
+}
+state "SCR01 Navbar (Redakteur)" as tapR{
+state "SCR02-02\nFahrzeug Liste\n(Redakteur)" as SCR0202R
+state "SCR05\nLogin" as SCR05R
+
+
+
+}
+state "SCR03\nFahrzeug anpassen" as SCR03
+state "SCR04\nFahrt auswerten" as SCR04
+state "SCR06\nFahrzeugvorlage anlegen" as SCR06
+
+[*] --> SCR0201
+SCR05 -> SCR0202R : click[Button]\n Login
+SCR05R -> SCR0202R : click[Button]\n Login
+
+SCR0201 --> SCR03 : click[Button]\n Weiter
+SCR03 --> SCR04 : click[Button]\n Berechnung 
+
+SCR0202R --> SCR03 : click[Button]\n Weiter
+SCR0202R --> SCR06 : click[Button]\nBearbeiten 
+SCR0202R --> SCR06 : click[Button]\n Anlegen 
+
+
+@enduml

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="461px" preserveAspectRatio="none" style="width:572px;height:461px;background:#FFFFFF;" version="1.1" viewBox="0 0 572 461" width="572px" zoomAndPan="magnify"><defs><filter height="300%" id="f10blblcesotso" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[01b0afd1b52a5c41390998c69e09386f]
+cluster SCR01--><rect fill="#FEFECE" filter="url(#f10blblcesotso)" height="343" rx="12.5" ry="12.5" style="stroke:#A80036;stroke-width:1.5;" width="553" x="7" y="106"/><rect fill="#FFFFFF" height="309.3906" rx="12.5" ry="12.5" style="stroke:#FFFFFF;stroke-width:1.0;" width="547" x="10" y="136.6094"/><line style="stroke:#A80036;stroke-width:1.5;" x1="7" x2="560" y1="133.6094" y2="133.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="236.5" y="124.5332">SCR01 Navbar</text><!--MD5=[0e7b61661723cf918ad408040851f2eb]
+cluster SCR03--><rect fill="#FEFECE" filter="url(#f10blblcesotso)" height="259" rx="12.5" ry="12.5" style="stroke:#A80036;stroke-width:1.5;" width="489" x="39" y="158"/><rect fill="#FFFFFF" height="207.7813" rx="12.5" ry="12.5" style="stroke:#FFFFFF;stroke-width:1.0;" width="483" x="42" y="206.2188"/><line style="stroke:#A80036;stroke-width:1.5;" x1="39" x2="528" y1="203.2188" y2="203.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45" x="261" y="176.5332">SCR03</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="220.5" y="194.1426">Fahrzeug anpassen</text><!--MD5=[9d292855f81b865339234d9f01743e41]
+cluster SCR07--><rect fill="#FEFECE" filter="url(#f10blblcesotso)" height="141" rx="12.5" ry="12.5" style="stroke:#A80036;stroke-width:1.5;" width="290" x="198" y="236"/><rect fill="#FFFFFF" height="89.7813" rx="12.5" ry="12.5" style="stroke:#FFFFFF;stroke-width:1.0;" width="284" x="201" y="284.2188"/><line style="stroke:#A80036;stroke-width:1.5;" x1="198" x2="488" y1="281.2188" y2="281.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45" x="320.5" y="254.5332">SCR07</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="97" x="294.5" y="272.1426">Fahrt eingeben</text><g id="SCR01.SCR03.SCR07.SCR04"><rect fill="#FEFECE" filter="url(#f10blblcesotso)" height="55.2188" rx="12.5" ry="12.5" style="stroke:#A80036;stroke-width:1.5;" width="123" x="340.5" y="298"/><line style="stroke:#A80036;stroke-width:1.5;" x1="340.5" x2="463.5" y1="343.2188" y2="343.2188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45" x="379.5" y="317.5332">SCR04</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="103" x="350.5" y="335.1426">Fahrt auswerten</text></g><ellipse cx="47" cy="16" fill="#000000" filter="url(#f10blblcesotso)" rx="10" ry="10" style="stroke:none;stroke-width:1.0;"/><!--MD5=[8db41b59059e4cbb908e1879a986be66]
+link *start to SCR03--><path d="M47,26.2 C47,38.8925 47,63.6419 47,93.6858 C47,108.7077 47,125.0533 47,141.8772 C47,146.0832 47,150.3191 47,154.5717 C47,155.6348 47,156.699 47,157.764 " fill="none" id="*start-to-SCR03" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="47,157.764,51,148.764,47,152.764,43,148.764,47,157.764" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="73" x="92.5" y="70.4951">click[Button]</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="158" x="52" y="86.8467">Weiter mit Fahrezugvorlage</text><!--MD5=[bb5b458ba2d7a0336aecfd5e70c3f52b]
+link SCR03 to SCR07--><path d="M47.46,325.5 C51.975,325.5 89.3125,325.5 126.6163,325.5 C145.2681,325.5 163.9116,325.5 178.4395,325.5 C185.7035,325.5 191.9386,325.5 196.6315,325.5 C196.9248,325.5 197.2121,325.5 197.4932,325.5 C197.6338,325.5 197.7728,325.5 197.9103,325.5 " fill="none" id="SCR03-to-SCR07" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="197.9103,325.5,188.9103,321.5,192.9103,325.5,188.9103,329.5,197.9103,325.5" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="73" x="90" y="302.9951">click[Button]</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="118" x="69.5" y="319.3467">Weiter mit Fahrezug</text><!--MD5=[63f8cf90724c904be81d312e8b4fb297]
+link SCR07 to SCR04--><path d="M206.56,325.5 C213.4,325.5 281.31,325.5 335.18,325.5 " fill="none" id="SCR07-to-SCR04" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="340.35,325.5,331.35,321.5,335.35,325.5,331.35,329.5,340.35,325.5" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="73" x="236.93" y="302.9951">click[Button]</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="94" x="228.43" y="319.3467">Weiter mit Fahrt</text><!--MD5=[15c3ece99316777ac1aef9ac0b48306f]
+@startuml
+
+state "SCR01 Navbar" as SCR01{
+    state "SCR03\nFahrzeug anpassen" as SCR03{
+    state "SCR07\nFahrt eingeben" as SCR07{
+        state "SCR04\nFahrt auswerten" as SCR04
+    }
+ 
+}
+
+}
+
+
+
+
+
+[*] - ->  SCR03 : click[Button]\n Weiter mit Fahrezugvorlage
+SCR03 -> SCR07 : click[Button]\n Weiter mit Fahrezug
+SCR07 -> SCR04 : click[Button]\n Weiter mit Fahrt
+
+
+
+
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: Cp1252
+Language: de
+Country: DE
+--></g></svg>

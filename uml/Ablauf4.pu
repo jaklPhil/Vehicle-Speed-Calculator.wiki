@@ -1,0 +1,29 @@
+@startuml ablauf4
+actor "AC03 \n Redakteur" as AC03
+participant "SYS01 \n Browser " as P1
+participant "SYS05 \n Web Server " as P5
+participant "SYS04 \n Website \n (Applikation)" as P4
+participant "SYS02 \n Authentifikation" as P2
+participant "SYS03 \n Datenbank " as P3
+
+
+
+autonumber
+P1->P5: Web Application abrufen
+P5->P4: Web Application anfrage
+P4->P3: Voredefienierte Fahrzeuge abfragen
+P3->P4: Voredefienierte Fahrzeuge zurückgeben
+P4->AC03: Web Application anzeigen
+
+
+AC03->P1: Web Application aufrufen
+P1->P5: Login abrufen
+P5->P4: Web Application anfrage
+AC03->P4: Login anfrage
+P4->P2: Login prüfen
+P2->P4: erfolgreicher Login
+
+AC03->P4: Voredefienierte Fahrzeuge editieren
+P4->P3: Änderungen speichern
+P4->AC03: Web Application anzeigen
+@enduml

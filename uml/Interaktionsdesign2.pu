@@ -1,0 +1,25 @@
+@startuml
+
+state "SCR01 Navbar" as SCR01{
+    state "SCR03\nFahrzeug anpassen" as SCR03{
+    state "SCR07\nFahrt eingeben" as SCR07{
+        state "SCR04\nFahrt auswerten" as SCR04
+    }
+ 
+}
+
+}
+
+
+
+
+
+[*] -->  SCR03 : click[Button]\n Weiter mit Fahrezugvorlage
+SCR03 -> SCR07 : click[Button]\n Weiter mit Fahrezug
+SCR07 -> SCR04 : click[Button]\n Weiter mit Fahrt
+
+
+
+
+
+@enduml

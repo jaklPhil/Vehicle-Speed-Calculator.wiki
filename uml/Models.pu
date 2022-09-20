@@ -1,0 +1,101 @@
+@startuml Models
+together {
+class RedateurLogin {
+	{field} string email
+	{field} string passwort
+}
+}
+class "FahrzeugList / FahrzeugListViewModel " as FList {
+		{field} Fahrzeug[] fahrzeuge
+		}
+		class "FahrzeugUserEdit / FahrzeugUserEditViewModel" as FEdit {
+			{field} Fahrzeug fahrzeug
+		}
+		class "FahrzeugVorlageEdit / FahrzeugVorlageViewModel" as FDEdit {
+			{field} Fahrzeug fahrzeug
+		}
+		class "FahrtEdit / FahrtEditViewModel" as FahrtEdit {
+			{field} Fahrt fahrt
+			{field} Fahrzeug fahrzeug
+		}
+		class "FahrtAuswertung / FahrtAuswertungViewModel" as FahrtAuswertung {
+			{field} Fahrt fahrt
+			{field} Fahrzeug fahrzeug
+		}
+
+abstract "localService" as LService {
+			{field} Fahrt fahrt
+			{field} Fahrzeug fahrzeug
+	
+}
+abstract "databseService" as DService {
+			{field} Fahrt fahrt
+			{field} Fahrzeug fahrzeug
+	
+}	
+together {
+	
+class "Fahrzeug" as Fahrzeug {
+	{field} string name
+	{field} string typ
+	{field} number gewicht
+	{field} number passagierGewicht
+	{field} number urWert
+	{field} number cwWert
+	{field} number stirnfläche
+	{field} string antriebsArt
+	{field} number antriebsEffizienz
+	{field} Mensch mensch
+	{field} Motor motor 
+}
+class "Fahrt" as Fahrt{
+	{field} number luftdichte
+	{field} number untergrund
+	{field} number geschwindigkeit
+	{field} number fahrwiderstand
+	{field} number radLeistung
+	{field} number antriebsLeistung
+	{field} number fahrzeit
+	{field} number strecke
+	{field} number energieverbrauch
+	
+}
+}
+
+together {
+		
+
+class Motor{
+	{field} string kraftstoff
+	{field} number kraftstoffverbrauch
+	{field} number effizienzMotor
+}
+class Mensch{
+	
+	{field} number kalorienverbrauch
+	{field} number effizienzMuskeln
+}
+}
+
+
+
+
+
+Fahrzeug "0..1" *-- Motor
+Fahrzeug "0..1" *-- Mensch
+FList  -> "1..1" FEdit 
+DService ->   FList 
+DService <->   FDEdit
+DService  *-- Fahrzeug
+LService  *-- Fahrzeug
+LService  *-- Fahrt
+LService <-- FEdit
+LService -> FList
+ 
+
+LService <--> FahrtEdit
+LService <--> FahrtAuswertung
+FEdit "1..1"--> FahrtEdit
+FahrtEdit "1..1"--> FahrtAuswertung
+
+@enduml

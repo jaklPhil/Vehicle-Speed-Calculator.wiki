@@ -1,0 +1,93 @@
+@startuml
+
+together {
+class Gericht {
+	{field} name
+	{field} preis
+	{field} vegetarisch
+	{field} vegan
+	{field} laktosefrei
+	{field} halal
+	{field} kategorie
+	{field} allergene
+	{field} zusatzstoffe
+	{field} bild
+	{field} kalorienarm
+	{field} fettarm
+}
+
+class Kategorie << enumeration >> {
+	Essen
+	Beilage
+}
+
+class Allergen << primitive >>
+class Zusatzstoff << primitive >>
+}
+
+together {
+class Nutzer {
+	{field} id
+	{field} anzeigename
+}
+
+class Gruppe {
+	{field} name
+}
+
+class Nachricht {
+	{field} sender
+	{field} text
+	{field} datum
+	{field} gruppe
+}
+}
+
+together {
+class Studiengang {
+	{field} name
+}
+
+class Veranstaltung {
+	{field} raum
+	{field} zeit
+	{field} name
+	{field} studiengang	
+}
+
+class Raum {
+	{field} bezeichnung
+	{field} koordinaten
+}
+
+class Professor {
+	{field} raum
+	{field} email
+	{field} vorname
+	{field} nachname
+	{field} telefonnummer	
+}
+}
+
+together {
+class Neuigkeit {
+	{field} titel
+	{field} text
+}
+}
+
+Gericht "0..*" - "1" Kategorie
+Gericht "0..*" - "0..*" Allergen
+Gericht "0..*" - "0..*" Zusatzstoff
+Gruppe "1" - "0..*" Nachricht
+Nutzer "0..*" - "0..*" Gruppe
+Nutzer "1" - "0..*" Nachricht
+Studiengang "1" - "1..*" Veranstaltung
+Veranstaltung "0..*" - "1" Raum
+Raum "1" - "0..1" Professor
+Gericht -[hidden]--> Nachricht
+Veranstaltung -[hidden]--> Nachricht
+Veranstaltung -[hidden]--> Neuigkeit
+
+@enduml
+

@@ -1,0 +1,54 @@
+@startuml Struktur1
+
+together {
+class Fahrzeug {
+	{field} name
+	{field} typ
+	{field} gewicht
+	{field} passagierGewicht
+	{field} urWert
+	{field} cwWert
+	{field} stirnfläche
+	{field} antriebsArt
+	{field} antriebsEffizienz
+	
+}
+
+class Fahrt{
+	{field} luftdichte
+	{field} untergrund
+	{field} geschwindigkeit
+	{field} fahrwiderstand
+	{field} radLeistung
+	{field} antriebsLeistung
+	{field} fahrzeit
+	{field} strecke
+	{field} energieverbrauch
+	
+}
+class Mensch{
+	
+	{field} kalorienverbrauch
+	{field} effizienzMuskeln
+}
+class Motor{
+	{field} kraftstoff
+	{field} kraftstoffverbrauch
+	{field} effizienzMotor
+}
+
+}
+
+
+class Redateur {
+	{field} email
+	{field} passwort
+}
+
+
+Fahrzeug -> "1" Fahrt
+Fahrzeug "0..1" *-- Mensch
+Fahrzeug "0..1" *-- Motor 
+
+
+@enduml

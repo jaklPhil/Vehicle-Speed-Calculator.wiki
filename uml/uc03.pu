@@ -1,0 +1,19 @@
+@startuml
+
+start
+:Redakteur Meldet sich an;
+if()then
+:neue Fahrzeugvorlage erstellen;
+else
+:bestehende Fahrzeugvorlage;
+
+if()then
+:Fahrzeugvorlage Löschen;
+else
+:Fahrzeugvorlage modifizieren;
+endif
+endif
+:Webstite aktualisiert Fahrzeugvorlagen;
+
+stop
+@enduml

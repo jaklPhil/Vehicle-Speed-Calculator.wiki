@@ -1,0 +1,18 @@
+
+@startuml
+(*)  --> "Redakteur Meldet sich an"
+If "neue Fahrzeugvorlage" then
+--> [JA] "neue Fahrzeugvorlage erstellen"
+--> Webstite aktualisiert Fahrzeugvorlagen
+else
+--> [Nein]If "Löschen" then
+--> [JA] "Fahrzeugvorlage Löschen"
+--> Webstite aktualisiert Fahrzeugvorlagen
+
+else
+--> [Nein]"bestehende Fahrzeugvorlage"
+--> Webstite aktualisiert Fahrzeugvorlagen
+Endif
+Endif
+-->(*)
+@enduml

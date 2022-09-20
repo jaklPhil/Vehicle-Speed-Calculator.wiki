@@ -1,0 +1,45 @@
+@startuml
+
+state "SCR01 Navbar" as SCR01{
+    
+    state "[Show]\nSCR01-01\n(Nutzer)" as SCR0101 <<inputPin>>
+    state "[Show]\nSCR01-02\n(Redakteur)" as SCR0102 <<inputPin>>
+    state "SCR02-01\nFahrzeug Listen" as SCR0201{
+            state "[Extend]" as SCR0202S <<inputPin>>
+            state "SCR02-02\nFahrzeug Liste\n(Redaktuer)" as SCR0202
+    }
+    state "SCR02-02\nFahrzeug Liste\n(Redaktuer)" as SCR0202
+    state "SCR05\nLogin" as SCR05
+    state "SCR06\nFahrzeugvorlage anlegen" as SCR06
+    state "SCR03\nFahrzeug anpassen" as SCR03{
+        state "SCR07\nFahrt eingeben" as SCR07{
+        state "SCR04\nFahrt auswerten" as SCR04
+        }
+    }
+}
+
+    state "Logout" as logout
+    logout : [state]
+
+    state "Login" as login
+    login : [state]
+
+
+
+
+[*] --> logout
+ logout --> SCR0101
+ login --> SCR0102
+ login --> SCR0202S
+ SCR0202S -->SCR0202
+ SCR0102 --> logout: click[Button]\n Logout
+SCR05 -> login:click[Button]\n Login\n(erfolgreich) \n\n\n\n 
+
+SCR0201 -->SCR03 : click[Button]\n Weiter mit\nFahrzeugvorlage
+SCR0202 --> SCR06 : click[Button]\n Vorlage Bearbeiten
+
+SCR0202--> SCR06 : click[Button]\n Neues Vorlage
+
+
+
+@enduml

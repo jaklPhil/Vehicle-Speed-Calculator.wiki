@@ -1,0 +1,12 @@
+@startuml
+
+#EEEEEE:App berechnet den Weg für den Nutzer;
+if () then
+:Nutzer folgt den Anweisungen der App;
+else 
+#EEEEEE:Nutzer weicht vom vorgeschlagenen Weg ab;
+#EEEEEE:App aktualisiert die Anweisungen;
+endif
+#EEEEEE:Nutzer erreicht gewünschtes Ziel;
+stop
+@enduml

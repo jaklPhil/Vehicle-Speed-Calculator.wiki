@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="570px" preserveAspectRatio="none" style="width:517px;height:570px;background:#FFFFFF;" version="1.1" viewBox="0 0 517 570" width="517px" zoomAndPan="magnify"><defs><filter height="300%" id="fiiulfqwvrd4w" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[3434940fafd4d55ae1a276edd3485145]
+cluster SYS04 Website--><rect fill="#FFFFFF" filter="url(#fiiulfqwvrd4w)" height="551" style="stroke:#000000;stroke-width:1.5;" width="351" x="154" y="7"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="105" x="277" y="23.5332">SYS04 Website</text><!--MD5=[ca1d737cd9a88e000061a4943edd9de3]
+cluster UC01--><rect fill="#FFFFFF" filter="url(#fiiulfqwvrd4w)" height="205" style="stroke:#000000;stroke-width:1.5;" width="303" x="178" y="51"/><line style="stroke:#000000;stroke-width:1.5;" x1="178" x2="481" y1="72.6094" y2="72.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="168" x="245.5" y="67.5332">UC01 Energieverbrauch</text><!--MD5=[7cf27d6a23c8b161338dcca303862aff]
+cluster UC02--><rect fill="#FFFFFF" filter="url(#fiiulfqwvrd4w)" height="189" style="stroke:#000000;stroke-width:1.5;" width="269" x="195" y="280"/><line style="stroke:#000000;stroke-width:1.5;" x1="195" x2="464" y1="301.6094" y2="301.6094"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="155" x="252" y="296.5332">UC02 Leistungsbedarf</text><ellipse cx="329.591" cy="514.9182" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="120.091" ry="26.4182" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="205" x="227.091" y="518.6467">UC03 Fahrzeugvorlage editieren</text><ellipse cx="329.5257" cy="117.0051" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="135.5257" ry="29.5051" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="238" x="210.5257" y="120.7337">US01-01 Kraftstoffverbrauch ermitteln</text><ellipse cx="329.6703" cy="211.0341" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="133.1703" ry="29.0341" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="233" x="213.1703" y="214.7626">US01-02 Kalorienverbrauch ermitteln</text><ellipse cx="329.7025" cy="342.1405" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="118.7025" ry="26.1405" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="202" x="228.7025" y="345.869">US02-01 Motorleistung ermitteln</text><ellipse cx="329.6359" cy="428.1272" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="113.6359" ry="25.1272" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="191" x="234.1359" y="431.8557">US02-02 Trittleistung ermitteln</text><!--MD5=[76139374d29ed3e8b6619310ac1badcd]
+entity AC01--><ellipse cx="70" cy="126" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M70,134 L70,161 M57,142 L83,142 M70,161 L57,176 M70,161 L83,176 " fill="none" filter="url(#fiiulfqwvrd4w)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="17" y="196.0332">AC01 Autofahrer</text><!--MD5=[4f736ef134883ad956ce24c8f5cba1b3]
+entity AC02--><ellipse cx="70" cy="284" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M70,292 L70,319 M57,300 L83,300 M70,319 L57,334 M70,319 L83,334 " fill="none" filter="url(#fiiulfqwvrd4w)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="128" x="6" y="354.0332">AC02 Fahrradfahrer</text><!--MD5=[532c055d432d5f0ebf0d9c95fccdd438]
+entity AC03--><ellipse cx="70" cy="483" fill="#FEFECE" filter="url(#fiiulfqwvrd4w)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M70,491 L70,518 M57,499 L83,499 M70,518 L57,533 M70,518 L83,533 " fill="none" filter="url(#fiiulfqwvrd4w)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="17.5" y="553.0332">AC03 Redakteur</text><!--MD5=[0d0e6cab55a19bb0d31337293241c16e]
+link AC01 to UC0101--><path d="M123.11,149.7 C149.47,145.51 182.58,140.23 214.47,135.16 " fill="none" id="AC01-to-UC0101" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="219.57,134.34,210.0536,131.8025,214.632,135.1249,211.3096,139.7033,219.57,134.34" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[259a2dc3937698f6aca4da7bde084c6e]
+link AC02 to UC0102--><path d="M134.32,290.18 C172.81,274.48 221.93,254.45 261.14,238.47 " fill="none" id="AC02-to-UC0102" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="265.87,236.54,256.026,236.2313,261.2395,238.4265,259.0444,243.64,265.87,236.54" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[58e9323b52a626b59fb93159002071b2]
+link AC01 to UC0201--><path d="M96.41,199.87 C109.45,218.81 126.66,240.39 146,256 C179.52,283.05 222.95,303.96 259.04,318.38 " fill="none" id="AC01-to-UC0201" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="263.85,320.29,256.9419,313.2702,259.1978,318.4578,254.0103,320.7137,263.85,320.29" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[6bc66b90c61e2af9e29a798b42b7f208]
+link AC02 to UC0202--><path d="M108.9,357.8 C119.98,367.98 132.71,377.95 146,385 C170.91,398.21 199.85,407.4 227.25,413.78 " fill="none" id="AC02-to-UC0202" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="232.34,414.94,224.4585,409.0339,227.4659,413.8251,222.6747,416.8325,232.34,414.94" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[b3324b944e3913d3fe4e3eaec997d36a]
+link AC03 to UC03--><path d="M122.8,515 C146.47,515 175.62,515 204.46,515 " fill="none" id="AC03-to-UC03" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="209.46,515,200.46,511,204.46,515,200.46,519,209.46,515" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[d5eb6237a8015571f39a87fe4e397e1c]
+@startuml
+left to right direction
+
+actor :AC01 Autofahrer: as AC01
+actor :AC02 Fahrradfahrer: as AC02
+actor :AC03 Redakteur: as AC03
+
+rectangle "SYS04 Website" {
+    card "UC01 Energieverbrauch"  as UC01{
+        (US01-01 Kraftstoffverbrauch ermitteln) as UC0101
+        (US01-02 Kalorienverbrauch ermitteln) as UC0102
+    }
+
+    card "UC02 Leistungsbedarf"  as UC02{
+        (US02-01 Motorleistung ermitteln) as UC0201
+        (US02-02 Trittleistung ermitteln) as UC0202
+    }
+
+(UC03 Fahrzeugvorlage editieren) as UC03
+
+}
+
+AC01 - -> UC0101
+AC02 - -> UC0102
+AC01 - -> UC0201
+AC02 - -> UC0202
+AC03 - -> UC03
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: Cp1252
+Language: de
+Country: DE
+--></g></svg>

@@ -1,0 +1,18 @@
+@startuml ablauf1
+actor "AC01/AC02 \n Nutzer" as AC01
+participant "SYS01 \n Browser " as P1
+participant "SYS05 \n Web Server " as P5
+participant "SYS04 \n Web Application" as P4
+
+participant "SYS03 \n Datenbank " as P3
+
+
+
+autonumber
+AC01->P1: Web Application aufrufen
+P1->P5: Web Server anfrage
+P5->P4: Web Application anfrage
+P4->P3: Fahrzeugvorlagen abfragen
+P3->P4: Fahrzeugvorlagen zurückgeben
+P4->AC01: Web Application anzeigen
+@enduml

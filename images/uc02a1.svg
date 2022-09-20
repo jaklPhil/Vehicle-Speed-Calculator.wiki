@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="315px" preserveAspectRatio="none" style="width:534px;height:315px;" version="1.1" viewBox="0 0 534 315" width="534px" zoomAndPan="magnify"><defs><filter height="300%" id="f18jirbryh2xkq" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><rect fill="#EEEEEE" filter="url(#f18jirbryh2xkq)" height="32" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="232" x="142.25" y="10"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="212" x="152.25" y="29.2402">App berechnet den Weg für den Nutzer</text><polygon fill="#FEFECE" filter="url(#f18jirbryh2xkq)" points="258.25,62,258.25,62,270.25,74,258.25,86,258.25,86,246.25,74,258.25,62" style="stroke: #A80036; stroke-width: 1.5;"/><rect fill="#FEFECE" filter="url(#f18jirbryh2xkq)" height="32" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="230" x="10" y="96"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="210" x="20" y="115.2402">Nutzer folgt den Anweisungen der App</text><rect fill="#EEEEEE" filter="url(#f18jirbryh2xkq)" height="32" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="263" x="260" y="96"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="243" x="270" y="115.2402">Nutzer weicht vom vorgeschlagenen Weg ab</text><rect fill="#EEEEEE" filter="url(#f18jirbryh2xkq)" height="32" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="202" x="290.5" y="148"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="182" x="300.5" y="167.2402">App aktualisiert die Anweisungen</text><polygon fill="#FEFECE" filter="url(#f18jirbryh2xkq)" points="258.25,186,270.25,198,258.25,210,246.25,198,258.25,186" style="stroke: #A80036; stroke-width: 1.5;"/><rect fill="#EEEEEE" filter="url(#f18jirbryh2xkq)" height="32" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="198" x="159.25" y="230"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="178" x="169.25" y="249.2402">Nutzer erreicht gewünschtes Ziel</text><ellipse cx="258.25" cy="293" fill="#FFFFFF" filter="url(#f18jirbryh2xkq)" rx="11" ry="11" style="stroke: #000000; stroke-width: 1.0;"/><ellipse cx="258.25" cy="293" fill="#000000" rx="6" ry="6" style="stroke: #7F7F7F; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="391.5" x2="391.5" y1="128" y2="148"/><polygon fill="#A80036" points="387.5,138,391.5,148,395.5,138,391.5,142" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="246.25" x2="125" y1="74" y2="74"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="125" x2="125" y1="74" y2="96"/><polygon fill="#A80036" points="121,86,125,96,129,86,125,90" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="270.25" x2="391.5" y1="74" y2="74"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="391.5" x2="391.5" y1="74" y2="96"/><polygon fill="#A80036" points="387.5,86,391.5,96,395.5,86,391.5,90" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="125" x2="125" y1="128" y2="198"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="125" x2="246.25" y1="198" y2="198"/><polygon fill="#A80036" points="236.25,194,246.25,198,236.25,202,240.25,198" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="391.5" x2="391.5" y1="180" y2="198"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="391.5" x2="270.25" y1="198" y2="198"/><polygon fill="#A80036" points="280.25,194,270.25,198,280.25,202,276.25,198" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="258.25" x2="258.25" y1="42" y2="62"/><polygon fill="#A80036" points="254.25,52,258.25,62,262.25,52,258.25,56" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="258.25" x2="258.25" y1="210" y2="230"/><polygon fill="#A80036" points="254.25,220,258.25,230,262.25,220,258.25,224" style="stroke: #A80036; stroke-width: 1.0;"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="258.25" x2="258.25" y1="262" y2="282"/><polygon fill="#A80036" points="254.25,272,258.25,282,262.25,272,258.25,276" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[0e524ca933b71ea0736a4e80d87f5b56]
+@startuml
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+#EEEEEE:App berechnet den Weg für den Nutzer;
+if () then
+:Nutzer folgt den Anweisungen der App;
+else 
+#EEEEEE:Nutzer weicht vom vorgeschlagenen Weg ab;
+#EEEEEE:App aktualisiert die Anweisungen;
+endif
+#EEEEEE:Nutzer erreicht gewünschtes Ziel;
+stop
+@enduml
+
+PlantUML version 1.2020.06(Sun Apr 05 14:38:32 CEST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_131-b11
+Operating System: Mac OS X
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

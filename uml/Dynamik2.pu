@@ -1,0 +1,39 @@
+@startuml
+actor "AC01/AC02 \n Nutzer" as AC01
+actor "AC03 \n Redakteur" as AC03
+
+participant "SYS04 \n Web Application" as P4
+
+participant "SYS03 \n Datenbank " as P3
+participant "SYS02 \n Authentifikation" as P2
+
+
+autonumber
+== Fahrezugvorlage anlegen (Redakteur) ==
+AC03->P4: Web Application abrufen 
+P4->P3: Fahrzeugvorlagen abfragen
+P3->P4: Fahrzeugvorlagen zurückgeben
+P4->AC03: Fahrzeugliste anzeigen
+
+
+
+AC03->P4: Login anfrage
+P4->P2: Login prüfen
+P2->P4: erfolgreicher Login
+P4->AC03: Web Application anzeigen
+AC03->P4: Fahrzeugvorlagen editieren
+P4->P3: Änderungen speichern
+P3->P4: Fahrzeugvorlagen zurückgeben
+P4->AC03: Fahrzeugliste anzeigen
+== Fahrezugvorlage verwenden (Nutzer)==
+AC01->P4: Web Application aufrufen
+P4->P3: Fahrzeugvorlagen abfragen
+P3->P4: Fahrzeugvorlagen zurückgeben
+P4->AC01: Web Application anzeigen
+AC01->P4: Fahrzeugvorlage Wählen
+P4->AC01: Fahrzeugvorlage anzeigen
+AC01->P4: Fahrzeugvorlage modifizieren
+P4->AC01: Fahrt anzeigen
+AC01->P4: Fahrt spezifizieren
+P4->AC01: Fahrt Auswertung anzeigen
+@enduml

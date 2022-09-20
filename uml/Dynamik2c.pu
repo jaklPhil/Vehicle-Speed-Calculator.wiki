@@ -1,0 +1,22 @@
+@startuml
+
+actor "Gruppenadmin" as AC01
+actor "Teilnehmer" as AC02
+participant "SYS03/SYS04\n(Mobile App)" as SYS03
+participant "SYS05\n(Mobile Backend)" as SYS05
+
+autonumber
+AC01->SYS03: Gruppe anlegen
+SYS03->SYS05: Gruppe anlegen
+AC02->SYS03: Gruppe suchen
+SYS03->SYS05: Gruppen abfragen
+SYS05->SYS03: Gruppen senden
+SYS03->AC02: Gruppen anzeigen
+AC02->SYS03: Gruppe beitreten
+SYS03->SYS05: Nutzer zu Gruppe hinzufügen
+AC02->SYS03: Nachricht schreiben
+SYS03->SYS05: Nachricht senden
+SYS05->SYS03: Nachricht verteilen
+SYS03->AC02: Nachricht zeigen
+SYS03->AC01: Nachricht zeigen
+@enduml

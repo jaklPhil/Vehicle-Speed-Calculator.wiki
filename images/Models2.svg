@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="599px" preserveAspectRatio="none" style="width:815px;height:599px;" version="1.1" viewBox="0 0 815 599" width="815px" zoomAndPan="magnify"><defs><filter height="300%" id="f19zxoft101gxt" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[580975e0129a61a0b68db6608e0afb7d]
+class MealEntityCategory--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="134" id="MealEntityCategory" style="stroke: #A80036; stroke-width: 1.5;" width="137" x="228.5" y="24"/><ellipse cx="242.5" cy="41" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M244.334,45.248 Q243.9238,45.459 243.4727,45.5645 Q243.0215,45.6699 242.5234,45.6699 Q240.7539,45.6699 239.8223,44.5039 Q238.8906,43.3379 238.8906,41.1348 Q238.8906,38.9258 239.8223,37.7598 Q240.7539,36.5938 242.5234,36.5938 Q243.0215,36.5938 243.4785,36.6992 Q243.9355,36.8047 244.334,37.0156 L244.334,38.9375 Q243.8887,38.5273 243.4697,38.3369 Q243.0508,38.1465 242.6055,38.1465 Q241.6563,38.1465 241.1729,38.8994 Q240.6895,39.6523 240.6895,41.1348 Q240.6895,42.6113 241.1729,43.3643 Q241.6563,44.1172 242.6055,44.1172 Q243.0508,44.1172 243.4697,43.9268 Q243.8887,43.7363 244.334,43.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="83" x="267.5" y="38.2402">«enumeration»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="107" x="255.5" y="50.2402">MealEntityCategory</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="229.5" x2="364.5" y1="58" y2="58"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="23" x="234.5" y="71.2402">dish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="234.5" y="83.2402">sidedish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="40" x="234.5" y="95.2402">dessert</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="33" x="234.5" y="107.2402">soups</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="62" x="234.5" y="119.2402">dishDefault</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="84" x="234.5" y="131.2402">dessertCounter</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="45" x="234.5" y="143.2402">dishGrill</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="229.5" x2="364.5" y1="150" y2="150"/><!--MD5=[0e1f265bc9cf2c36e1bc6ecaff58258f]
+class MealEntity--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="118" id="MealEntity" style="stroke: #A80036; stroke-width: 1.5;" width="169" x="24.5" y="32"/><ellipse cx="76.5" cy="47" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M78.334,51.248 Q77.9238,51.459 77.4727,51.5645 Q77.0215,51.6699 76.5234,51.6699 Q74.7539,51.6699 73.8223,50.5039 Q72.8906,49.3379 72.8906,47.1348 Q72.8906,44.9258 73.8223,43.7598 Q74.7539,42.5938 76.5234,42.5938 Q77.0215,42.5938 77.4785,42.6992 Q77.9355,42.8047 78.334,43.0156 L78.334,44.9375 Q77.8887,44.5273 77.4697,44.3369 Q77.0508,44.1465 76.6055,44.1465 Q75.6563,44.1465 75.1729,44.8994 Q74.6895,45.6523 74.6895,47.1348 Q74.6895,48.6113 75.1729,49.3643 Q75.6563,50.1172 76.6055,50.1172 Q77.0508,50.1172 77.4697,49.9268 Q77.8887,49.7363 78.334,49.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="57" x="95.5" y="50.2402">MealEntity</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="25.5" x2="192.5" y1="62" y2="62"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="53" x="30.5" y="75.2402">Date date</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="66" x="30.5" y="87.2402">String name</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="76" x="30.5" y="99.2402">Double[] price</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="157" x="30.5" y="111.2402">MealEntityCategory category</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="62" x="30.5" y="123.2402">URL image</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="92" x="30.5" y="135.2402">String[] allergens</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="25.5" x2="192.5" y1="142" y2="142"/><!--MD5=[6ad1805f3419cdd00ac70ec3d69b8daa]
+class MealViewModelCategory--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="98" id="MealViewModelCategory" style="stroke: #A80036; stroke-width: 1.5;" width="168" x="636" y="42"/><ellipse cx="650" cy="59" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M651.834,63.248 Q651.4238,63.459 650.9727,63.5645 Q650.5215,63.6699 650.0234,63.6699 Q648.2539,63.6699 647.3223,62.5039 Q646.3906,61.3379 646.3906,59.1348 Q646.3906,56.9258 647.3223,55.7598 Q648.2539,54.5938 650.0234,54.5938 Q650.5215,54.5938 650.9785,54.6992 Q651.4355,54.8047 651.834,55.0156 L651.834,56.9375 Q651.3887,56.5273 650.9697,56.3369 Q650.5508,56.1465 650.1055,56.1465 Q649.1563,56.1465 648.6729,56.8994 Q648.1895,57.6523 648.1895,59.1348 Q648.1895,60.6113 648.6729,61.3643 Q649.1563,62.1172 650.1055,62.1172 Q650.5508,62.1172 650.9697,61.9268 Q651.3887,61.7363 651.834,61.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="83" x="690.5" y="56.2402">«enumeration»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="138" x="663" y="68.2402">MealViewModelCategory</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="637" x2="803" y1="76" y2="76"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="23" x="642" y="89.2402">dish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="642" y="101.2402">sidedish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="40" x="642" y="113.2402">dessert</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="33" x="642" y="125.2402">soups</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="637" x2="803" y1="132" y2="132"/><!--MD5=[b1e29f078d3d7d38db986446191fb10f]
+class MealViewModel--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="106" id="MealViewModel" style="stroke: #A80036; stroke-width: 1.5;" width="200" x="401" y="38"/><ellipse cx="453" cy="53" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M454.834,57.248 Q454.4238,57.459 453.9727,57.5645 Q453.5215,57.6699 453.0234,57.6699 Q451.2539,57.6699 450.3223,56.5039 Q449.3906,55.3379 449.3906,53.1348 Q449.3906,50.9258 450.3223,49.7598 Q451.2539,48.5938 453.0234,48.5938 Q453.5215,48.5938 453.9785,48.6992 Q454.4355,48.8047 454.834,49.0156 L454.834,50.9375 Q454.3887,50.5273 453.9697,50.3369 Q453.5508,50.1465 453.1055,50.1465 Q452.1563,50.1465 451.6729,50.8994 Q451.1895,51.6523 451.1895,53.1348 Q451.1895,54.6113 451.6729,55.3643 Q452.1563,56.1172 453.1055,56.1172 Q453.5508,56.1172 453.9697,55.9268 Q454.3887,55.7363 454.834,55.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="88" x="472" y="56.2402">MealViewModel</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="402" x2="600" y1="68" y2="68"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="66" x="407" y="81.2402">String name</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="62" x="407" y="93.2402">String price</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="188" x="407" y="105.2402">MealViewModelCategory category</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="62" x="407" y="117.2402">URL image</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="92" x="407" y="129.2402">String[] allergens</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="402" x2="600" y1="136" y2="136"/><!--MD5=[8e645fb41f49879175e226c6f983d2f7]
+class Prof--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="106" id="Prof" style="stroke: #A80036; stroke-width: 1.5;" width="174" x="31" y="279"/><ellipse cx="45" cy="294" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M46.834,298.248 Q46.4238,298.459 45.9727,298.5645 Q45.5215,298.6699 45.0234,298.6699 Q43.2539,298.6699 42.3223,297.5039 Q41.3906,296.3379 41.3906,294.1348 Q41.3906,291.9258 42.3223,290.7598 Q43.2539,289.5938 45.0234,289.5938 Q45.5215,289.5938 45.9785,289.6992 Q46.4355,289.8047 46.834,290.0156 L46.834,291.9375 Q46.3887,291.5273 45.9697,291.3369 Q45.5508,291.1465 45.1055,291.1465 Q44.1563,291.1465 43.6729,291.8994 Q43.1895,292.6523 43.1895,294.1348 Q43.1895,295.6113 43.6729,296.3643 Q44.1563,297.1172 45.1055,297.1172 Q45.5508,297.1172 45.9697,296.9268 Q46.3887,296.7363 46.834,296.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="144" x="58" y="297.2402">ProfEntity / ProfViewModel</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="32" x2="204" y1="309" y2="309"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="66" x="37" y="322.2402">String name</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="37" y="334.2402">String field</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="70" x="37" y="346.2402">String phone</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="37" y="358.2402">String mail</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="47" x="37" y="370.2402">URL link</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="32" x2="204" y1="377" y2="377"/><!--MD5=[bea5b0d46523efab5ea1c1d339f396f0]
+class Message--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="94" id="Message" style="stroke: #A80036; stroke-width: 1.5;" width="230" x="243" y="285"/><ellipse cx="257" cy="300" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M258.834,304.248 Q258.4238,304.459 257.9727,304.5645 Q257.5215,304.6699 257.0234,304.6699 Q255.2539,304.6699 254.3223,303.5039 Q253.3906,302.3379 253.3906,300.1348 Q253.3906,297.9258 254.3223,296.7598 Q255.2539,295.5938 257.0234,295.5938 Q257.5215,295.5938 257.9785,295.6992 Q258.4355,295.8047 258.834,296.0156 L258.834,297.9375 Q258.3887,297.5273 257.9697,297.3369 Q257.5508,297.1465 257.1055,297.1465 Q256.1563,297.1465 255.6729,297.8994 Q255.1895,298.6523 255.1895,300.1348 Q255.1895,301.6113 255.6729,302.3643 Q256.1563,303.1172 257.1055,303.1172 Q257.5508,303.1172 257.9697,302.9268 Q258.3887,302.7363 258.834,302.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="200" x="270" y="303.2402">MessageEntity / MessageViewModel</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="244" x2="472" y1="315" y2="315"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="83" x="249" y="328.2402">String senderId</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="147" x="249" y="340.2402">String senderDisplayName</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="53" x="249" y="352.2402">Date date</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="249" y="364.2402">String text</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="244" x2="472" y1="371" y2="371"/><!--MD5=[1e4e6ac1845d89d680410515caa0c0ac]
+class Channel--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="82" id="Channel" style="stroke: #A80036; stroke-width: 1.5;" width="224" x="22" y="506"/><ellipse cx="36" cy="521" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M37.834,525.248 Q37.4238,525.459 36.9727,525.5645 Q36.5215,525.6699 36.0234,525.6699 Q34.2539,525.6699 33.3223,524.5039 Q32.3906,523.3379 32.3906,521.1348 Q32.3906,518.9258 33.3223,517.7598 Q34.2539,516.5938 36.0234,516.5938 Q36.5215,516.5938 36.9785,516.6992 Q37.4355,516.8047 37.834,517.0156 L37.834,518.9375 Q37.3887,518.5273 36.9697,518.3369 Q36.5508,518.1465 36.1055,518.1465 Q35.1563,518.1465 34.6729,518.8994 Q34.1895,519.6523 34.1895,521.1348 Q34.1895,522.6113 34.6729,523.3643 Q35.1563,524.1172 36.1055,524.1172 Q36.5508,524.1172 36.9697,523.9268 Q37.3887,523.7363 37.834,523.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="194" x="49" y="524.2402">ChannelEntity / ChannelViewModel</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="23" x2="245" y1="536" y2="536"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="43" x="28" y="549.2402">UUID id</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="66" x="28" y="561.2402">String name</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="78" x="28" y="573.2402">String revision</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="23" x2="245" y1="580" y2="580"/><!--MD5=[cbaac4eed5b318c44b2ea50495fa77ea]
+class News--><rect fill="#FEFECE" filter="url(#f19zxoft101gxt)" height="82" id="News" style="stroke: #A80036; stroke-width: 1.5;" width="192" x="281" y="506"/><ellipse cx="295" cy="521" fill="#ADD1B2" rx="10" ry="10" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M296.834,525.248 Q296.4238,525.459 295.9727,525.5645 Q295.5215,525.6699 295.0234,525.6699 Q293.2539,525.6699 292.3223,524.5039 Q291.3906,523.3379 291.3906,521.1348 Q291.3906,518.9258 292.3223,517.7598 Q293.2539,516.5938 295.0234,516.5938 Q295.5215,516.5938 295.9785,516.6992 Q296.4355,516.8047 296.834,517.0156 L296.834,518.9375 Q296.3887,518.5273 295.9697,518.3369 Q295.5508,518.1465 295.1055,518.1465 Q294.1563,518.1465 293.6729,518.8994 Q293.1895,519.6523 293.1895,521.1348 Q293.1895,522.6113 293.6729,523.3643 Q294.1563,524.1172 295.1055,524.1172 Q295.5508,524.1172 295.9697,523.9268 Q296.3887,523.7363 296.834,523.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="162" x="308" y="524.2402">NewsEntity / NewsViewModel</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="282" x2="472" y1="536" y2="536"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="287" y="549.2402">String title</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="287" y="561.2402">String link</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="76" x="287" y="573.2402">Date pubDate</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="282" x2="472" y1="580" y2="580"/><!--MD5=[0fe27cf06784cd0b28501584017050a7]
+link MealEntity to MealEntityCategory--><path d="M193.8203,91 C205.3743,91 216.9283,91 228.4822,91 " fill="none" id="MealEntity-MealEntityCategory" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="18" x="201.5898" y="87.7434">0..*</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="7" x="213.6053" y="87.584">1</text><!--MD5=[4b02671537c827816c55995cf84e5df0]
+link MealViewModel to MealViewModelCategory--><path d="M601.0898,91 C612.7022,91 624.3145,91 635.9268,91 " fill="none" id="MealViewModel-MealViewModelCategory" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="18" x="609.1011" y="87.7996">0..*</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="7" x="621.1273" y="87.7059">1</text><!--MD5=[f2aca4ed1522a84ef0fb54438287ed29]
+link MealEntity to Prof--><!--MD5=[9bfbb3cd36b92d06a0779d671f0bf8a2]
+link MealViewModel to Message--><!--MD5=[0ffb9f80dbed85ee915c2ae28c6f1526]
+link Prof to Channel--><!--MD5=[ec40a2e42dafdfcf845056527ee2a12d]
+link Message to News--><!--MD5=[f54ccc24bf9667e9afaa403bb7280998]
+@startuml
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+together {
+class MealEntityCategory << enumeration >> {
+	dish
+	sidedish
+	dessert
+	soups
+	dishDefault
+	dessertCounter
+	dishGrill
+}
+
+class MealEntity {
+	{field} Date date
+	{field} String name
+	{field} Double[] price
+	{field} MealEntityCategory category
+	{field} URL image
+	{field} String[] allergens
+}
+
+
+class MealViewModelCategory << enumeration >> {
+	dish
+	sidedish
+	dessert
+	soups
+}
+
+class MealViewModel {
+	{field} String name
+	{field} String price
+	{field} MealViewModelCategory category
+	{field} URL image
+	{field} String[] allergens
+}
+}
+
+MealEntity "0..*" - "1" MealEntityCategory
+MealViewModel "0..*" - "1" MealViewModelCategory
+
+together {
+class "ProfEntity / ProfViewModel" as Prof {
+	{field} String name
+	{field} String field
+	{field} String phone
+	{field} String mail
+	{field} URL link
+}
+
+class "MessageEntity / MessageViewModel" as Message {
+	{field} String senderId
+	{field} String senderDisplayName
+	{field} Date date
+	{field} String text
+}
+
+class "ChannelEntity / ChannelViewModel" as Channel {
+	{field} UUID id
+	{field} String name
+	{field} String revision
+}
+
+class "NewsEntity / NewsViewModel" as News {
+	{field} String title
+	{field} String link
+	{field} Date pubDate
+}
+}
+
+MealEntity -[hidden]- -> Prof
+MealViewModel -[hidden]- -> Message
+Prof -[hidden]- -> Channel
+Message -[hidden]- -> News
+
+
+@enduml
+
+PlantUML version 1.2020.06(Sun Apr 05 14:38:32 CEST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_131-b11
+Operating System: Mac OS X
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

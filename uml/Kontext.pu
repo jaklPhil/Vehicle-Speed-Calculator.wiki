@@ -1,0 +1,47 @@
+@startuml kontext
+
+
+
+
+  
+
+actor :AC03 Redakteur: as AC03
+package "Standard Nutzer" {
+  actor :AC01 Autofahrer: as AC01
+  actor :AC02 Fahrradfahrer: as AC02
+}
+
+
+package "Backend" {
+  
+  component [SYS02 Authentifikation] as SYS02
+  component [SYS03 Datenbank] as SYS03
+  component [SYS05 Web Server] as SYS05
+}
+
+package "Browser" {
+
+  component [SYS01 Web Browser] as SYS01 
+  
+}
+
+package "Website" {
+  component [SYS04 Website] as SYS04
+}
+
+
+AC01 - SYS01
+AC02 - SYS01
+AC03 - SYS01
+
+
+
+
+
+SYS01 ..> SYS05 : HTTP GET
+SYS05 ..> SYS04 : HTTP GET
+SYS04 <..> SYS02 : HTTP REST 
+SYS04 <..> SYS03 : HTTP REST 
+
+
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+
+state Tabs {
+state "SCR02\nFeed" as SCR04
+state "SCR01\nMensaplan" as SCR03
+state "<<OS specific>>\nSCR05\nEinstellungen" as SCR09
+state "SCR03\nProfessoren" as SCR06
+state "SCR04\nStundenplan" as SCR02
+}
+[*] --> SCR03
+
+state "SCR06\nGruppe abonnieren" as SCR08
+state "<<WebView>>\nSCR08\nWebanzeige" as SCR11
+state "SCR07\nNachricht schreiben" as SCR12
+state "SCR09\nFilter" as SCR13
+
+SCR06 --> SCR11 : tap[Prof]
+SCR04 --> SCR08 : tap[Add Button]
+SCR04 --> SCR12 : tap[Compose]
+SCR09 --> SCR13 : tap[Filter]
+@enduml

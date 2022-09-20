@@ -1,0 +1,29 @@
+@startuml
+left to right direction
+
+actor :AC01 Autofahrer: as AC01
+actor :AC02 Fahrradfahrer: as AC02
+actor :AC03 Redakteur: as AC03
+
+rectangle "SYS04 Website" {
+    card "UC01 Energieverbrauch"  as UC01{
+        (US01-01 Kraftstoffverbrauch ermitteln) as UC0101
+        (US01-02 Kalorienverbrauch ermitteln) as UC0102
+    }
+
+    card "UC02 Leistungsbedarf"  as UC02{
+        (US02-01 Motorleistung ermitteln) as UC0201
+        (US02-02 Trittleistung ermitteln) as UC0202
+    }
+
+(UC03 Fahrzeugvorlage editieren) as UC03
+
+}
+
+AC01 --> UC0101
+AC02 --> UC0102
+AC01 --> UC0201
+AC02 --> UC0202
+AC03 --> UC03
+
+@enduml

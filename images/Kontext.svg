@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="341px" preserveAspectRatio="none" style="width:968px;height:341px;background:#FFFFFF;" version="1.1" viewBox="0 0 968 341" width="968px" zoomAndPan="magnify"><defs><filter height="300%" id="f1wmqof087poz8" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[add44e734f5f2cb6e80fdbd068a599f7]
+cluster Standard Nutzer--><polygon fill="#FFFFFF" filter="url(#f1wmqof087poz8)" points="16,49.82,135,49.82,142,73.4294,317,73.4294,317,184.82,16,184.82,16,49.82" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="16" x2="142" y1="73.4294" y2="73.4294"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="113" x="20" y="66.3532">Standard Nutzer</text><!--MD5=[b4e09d266be9964199f2622adcc056fa]
+cluster Backend--><polygon fill="#FFFFFF" filter="url(#f1wmqof087poz8)" points="347,234.82,414,234.82,421,258.4294,951,258.4294,951,334.82,347,334.82,347,234.82" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="347" x2="421" y1="258.4294" y2="258.4294"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="61" x="351" y="251.3532">Backend</text><!--MD5=[8699c0c8e953ee53654a072cc875bfb4]
+cluster Browser--><polygon fill="#FFFFFF" filter="url(#f1wmqof087poz8)" points="341,67.32,406,67.32,413,90.9294,545,90.9294,545,167.32,341,167.32,341,67.32" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="341" x2="413" y1="90.9294" y2="90.9294"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="59" x="345" y="83.8532">Browser</text><!--MD5=[678cf225ed631456e5129914e9e3fa09]
+cluster Website--><polygon fill="#FFFFFF" filter="url(#f1wmqof087poz8)" points="569,67.32,632,67.32,639,90.9294,739,90.9294,739,167.32,569,167.32,569,67.32" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="569" x2="639" y1="90.9294" y2="90.9294"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="57" x="573" y="83.8532">Website</text><!--MD5=[76139374d29ed3e8b6619310ac1badcd]
+entity AC01--><ellipse cx="248" cy="95.32" fill="#FEFECE" filter="url(#f1wmqof087poz8)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M248,103.32 L248,130.32 M235,111.32 L261,111.32 M248,130.32 L235,145.32 M248,130.32 L261,145.32 " fill="none" filter="url(#f1wmqof087poz8)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="195" y="165.3532">AC01 Autofahrer</text><!--MD5=[4f736ef134883ad956ce24c8f5cba1b3]
+entity AC02--><ellipse cx="96" cy="95.32" fill="#FEFECE" filter="url(#f1wmqof087poz8)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M96,103.32 L96,130.32 M83,111.32 L109,111.32 M96,130.32 L83,145.32 M96,130.32 L109,145.32 " fill="none" filter="url(#f1wmqof087poz8)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="128" x="32" y="165.3532">AC02 Fahrradfahrer</text><!--MD5=[a261bf4f4549f6797bfe2f78a5224f31]
+entity SYS02--><rect fill="#FEFECE" filter="url(#f1wmqof087poz8)" height="47.6094" style="stroke:#A80036;stroke-width:1.5;" width="184" x="560" y="270.82"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="724" y="275.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="722" y="277.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="722" y="281.82"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144" x="575" y="305.3532">SYS02 Authentifikation</text><!--MD5=[604ac28eb62b9cec15ab88a733caa912]
+entity SYS03--><rect fill="#FEFECE" filter="url(#f1wmqof087poz8)" height="47.6094" style="stroke:#A80036;stroke-width:1.5;" width="156" x="779" y="270.82"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="915" y="275.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="913" y="277.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="913" y="281.82"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="794" y="305.3532">SYS03 Datenbank</text><!--MD5=[81b21c1e5343c72791ca5c80ab142c2c]
+entity SYS05--><rect fill="#FEFECE" filter="url(#f1wmqof087poz8)" height="47.6094" style="stroke:#A80036;stroke-width:1.5;" width="162" x="363" y="270.82"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="505" y="275.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="503" y="277.82"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="503" y="281.82"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="122" x="378" y="305.3532">SYS05 Web Server</text><!--MD5=[f70f8a8366c9ac33e8b41a38ee37ebbf]
+entity SYS01--><rect fill="#FEFECE" filter="url(#f1wmqof087poz8)" height="47.6094" style="stroke:#A80036;stroke-width:1.5;" width="171" x="357.5" y="103.32"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="508.5" y="108.32"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="506.5" y="110.32"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="506.5" y="114.32"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="372.5" y="137.8532">SYS01 Web Browser</text><!--MD5=[19bf7700686490d446566c559a47fb39]
+entity SYS04--><rect fill="#FEFECE" filter="url(#f1wmqof087poz8)" height="47.6094" style="stroke:#A80036;stroke-width:1.5;" width="138" x="585" y="103.32"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="703" y="108.32"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="701" y="110.32"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="701" y="114.32"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98" x="600" y="137.8532">SYS04 Website</text><!--MD5=[532c055d432d5f0ebf0d9c95fccdd438]
+entity AC03--><ellipse cx="811" cy="95.32" fill="#FEFECE" filter="url(#f1wmqof087poz8)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M811,103.32 L811,130.32 M798,111.32 L824,111.32 M811,130.32 L798,145.32 M811,130.32 L824,145.32 " fill="none" filter="url(#f1wmqof087poz8)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="758.5" y="165.3532">AC03 Redakteur</text><!--MD5=[356cd28e65eb16bb6206aa310d645350]
+link AC01 to SYS01--><path d="M301.32,127.32 C320.04,127.32 338.77,127.32 357.49,127.32 " fill="none" id="AC01-SYS01" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[9989ae29da507c33c7b31b67d2b92eeb]
+link AC02 to SYS01--><path d="M122.85,85.73 C140.16,63.19 164.94,37.75 194.5,26.82 C238.27,10.63 254.99,12.78 299.5,26.82 C346.78,41.73 392.03,78.4 418.67,103.07 " fill="none" id="AC02-SYS01" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[97a0eb60359977c60d5a53034b52ecbb]
+link AC03 to SYS01--><path d="M787.82,85.64 C772.45,62.91 749.88,37.32 721.5,26.82 C665.23,6 643.72,8.77 586.5,26.82 C539.22,41.73 493.97,78.4 467.33,103.07 " fill="none" id="AC03-SYS01" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[8d67aaebecbfd95d13688c4dc57bb112]
+link SYS01 to SYS05--><path d="M442.6,151.5 C442.37,165.73 442.11,184.33 442,200.82 C441.94,208.82 441.89,210.82 442,218.82 C442.21,234.25 442.65,251.46 443.07,265.49 " fill="none" id="SYS01-to-SYS05" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="443.22,270.51,446.9353,261.3888,443.0629,265.5125,438.9393,261.6401,443.22,270.51" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="62" x="443" y="215.3151">HTTP GET</text><!--MD5=[29a24256d660435ed6fd1f1503f24ada]
+link SYS05 to SYS04--><path d="M473.29,270.74 C511.94,240.28 579.81,186.79 620.47,154.75 " fill="none" id="SYS05-to-SYS04" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="624.8,151.33,615.2569,153.765,620.8749,154.4273,620.2126,160.0452,624.8,151.33" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="62" x="563" y="215.3151">HTTP GET</text><!--MD5=[a38e5b8929c10dab291265af3ad8e675]
+link SYS04 to SYS02--><path d="M653.66,156.72 C653.29,187.18 652.71,235.27 652.34,265.65 " fill="none" id="SYS04-SYS02" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="652.28,270.74,656.3826,261.7863,652.3371,265.7403,648.3831,261.6949,652.28,270.74" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="653.72,151.33,649.6174,160.2837,653.6629,156.3297,657.6169,160.3751,653.72,151.33" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="70" x="654" y="215.3151">HTTP REST</text><!--MD5=[63182b63de4ae70a99690e82434cc7a7]
+link SYS04 to SYS03--><path d="M686.42,154.75 C724.34,185.66 786.75,236.55 824.64,267.44 " fill="none" id="SYS04-SYS03" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="828.69,270.74,824.2432,261.9522,824.8151,267.58,819.1873,268.152,828.69,270.74" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="682.23,151.33,686.6768,160.1178,686.1049,154.49,691.7327,153.918,682.23,151.33" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="70" x="762" y="215.3151">HTTP REST</text><!--MD5=[f5e75434aa975558b6fae5c266f30fec]
+@startuml kontext
+
+
+
+
+  
+
+actor :AC03 Redakteur: as AC03
+package "Standard Nutzer" {
+  actor :AC01 Autofahrer: as AC01
+  actor :AC02 Fahrradfahrer: as AC02
+}
+
+
+package "Backend" {
+  
+  component [SYS02 Authentifikation] as SYS02
+  component [SYS03 Datenbank] as SYS03
+  component [SYS05 Web Server] as SYS05
+}
+
+package "Browser" {
+
+  component [SYS01 Web Browser] as SYS01 
+  
+}
+
+package "Website" {
+  component [SYS04 Website] as SYS04
+}
+
+
+AC01 - SYS01
+AC02 - SYS01
+AC03 - SYS01
+
+
+
+
+
+SYS01 ..> SYS05 : HTTP GET
+SYS05 ..> SYS04 : HTTP GET
+SYS04 <..> SYS02 : HTTP REST 
+SYS04 <..> SYS03 : HTTP REST 
+
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: Cp1252
+Language: de
+Country: DE
+--></g></svg>

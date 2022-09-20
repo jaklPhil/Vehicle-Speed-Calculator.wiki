@@ -1,0 +1,17 @@
+@startuml
+
+start
+:Nutzer wählt eine Fahrzeugvorlage;
+:Nutzer spezifieziert die Fahrzeugvorlage;
+if () then
+:Nutzer spezifieziert seine Geschwindigkeit;
+else 
+:Nutzer spezifieziert seine Leistung;
+endif
+:Nutzer spezifieziert seine Strecke;
+:Website ermittelt Antwort;
+stop
+@enduml
+
+
+
